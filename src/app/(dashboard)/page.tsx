@@ -1,4 +1,4 @@
-export const Dashboard=()=>{
+export default function Dashboard(){
     return (
         <>
             <h1>Helloooooooooo</h1>
